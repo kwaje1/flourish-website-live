@@ -198,9 +198,9 @@
 </style>
 </head>
 <body>
-<form name="waitlist" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="hidden" name="form-name" value="waitlist"><input type="email" name="email"><input name="bot-field"></form>
-<form name="newsletter" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="hidden" name="form-name" value="newsletter"><input type="email" name="email"><input name="bot-field"></form>
-<form name="workbook" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="hidden" name="form-name" value="workbook"><input type="text" name="name"><input type="email" name="email"><input name="bot-field"></form>
+<form hidden method='post' name='waitlist'><input type="hidden" name="form-name" value="waitlist"><input type="email" name="email"><input name="bot-field"></form>
+<form hidden method='post' name='newsletter'><input type="hidden" name="form-name" value="newsletter"><input type="email" name="email"><input name="bot-field"></form>
+<form hidden method='post' name='workbook'><input type="hidden" name="form-name" value="workbook"><input type="text" name="name"><input type="email" name="email"><input name="bot-field"></form>
 
 <!-- Gumroad overlay checkout (opens buy buttons in a modal, no redirect) -->
 <script src="https://gumroad.com/js/gumroad.js"></script>
@@ -227,8 +227,8 @@
     <a href="#resources">Resources</a>
     <a href="#story">My story</a>
     <a href="#results">Results</a>
-    <a href="brands.html">For brands</a>
-    <a href="#book" class="navcta btnlink magnetic">Book a call</a>
+    <a href='/brands'>For brands</a>
+    <a href="https://calendly.com/krish-waje/30min" class="navcta btnlink magnetic">Book a free call</a>
   </div>
 </nav>
 
@@ -240,7 +240,7 @@
     <h1 id="headline"></h1>
     <p class="sub">I left corporate, built and scaled my own eCommerce brand from zero, and got featured 25+ times along the way. Now I help founders get clear, move fast, and build a business that funds the life they actually want — strategy, social, website, ads, the lot.</p>
     <div class="cta-row">
-      <a href="#book" class="btn btn-fill magnetic">Book a strategy call</a>
+      <a href="https://calendly.com/krish-waje/30min" class="btn btn-fill magnetic">Book a free Clarity Call</a>
       <a href="#services" class="btn btn-ghost magnetic">How I can help</a>
     </div>
   </div>
@@ -262,19 +262,18 @@
   <div class="svc-grid">
     <div class="svc reveal magnetic">
       <div class="num">01</div>
-      <div class="tag">One-off call</div>
-      <h3>1:1 Strategy Session</h3>
-      <div class="price">$299 AUD · one focused hour</div>
-      <p>One hour to talk through whatever you're stuck on — ideation, strategy, pricing, positioning, social, email marketing, ads. You bring the questions, you leave with a clear, personalised action plan.</p>
-      <a class="svc-link" href="#book">Book a session →</a>
+      <div class="tag">Free · 20–30 min</div>
+      <h3>Free Clarity Call</h3>
+      <div class="price">Free · Google Meet</div>
+      <p>A short discovery call to see where you are, what's stuck, and whether working together makes sense. No pitch deck energy — just clear next steps. If it's a fit, we'll talk about a paid Strategy Session after.</p>
+      <a class="svc-link" href="https://calendly.com/krish-waje/30min">Book free Clarity Call →</a>
     </div>
     <div class="svc reveal magnetic">
       <div class="num">02</div>
-      <div class="tag">Ongoing support</div>
-      <h3>Multi-Session Package</h3>
-      <div class="price">Contact for pricing</div>
-      <p>More than a single call — a series of sessions at a lower per-hour rate. Perfect for the lead-up to a launch, a focused project sprint, or ongoing accountability as you build. We scope it to what you need.</p>
-      <a class="svc-link" href="#book">Enquire about a package →</a>
+      <div class="tag">After the Clarity Call</div>
+      <h3>1:1 Strategy Session</h3>
+      <p>One hour to dig into ideation, strategy, pricing, positioning, social, email, or ads. You bring the questions; you leave with a personalised action plan. Booked after a free Clarity Call — or enquire if you already know you want the full hour. Need ongoing support? Ask on the call — multi-session packages available.</p>
+      <a class="svc-link" href="https://calendly.com/krish-waje/30min">Start with a free call →</a>
     </div>
     <div class="svc soon reveal magnetic">
       <div class="num">03</div>
@@ -314,7 +313,7 @@
       <p>I did the "right" things: school, uni, the corporate climb. From the outside I'd made it. Inside, I felt like a small cog in a system I didn't believe in. Then I was made redundant — and finally committed to building something of my own.</p>
       <p>So I went all in on <strong>Lunaire</strong>, my refillable candle brand. I learned to source, price, market and operate a real business — not in theory, in practice. Expensive mistakes included.</p>
       <p>Today my business supports my life instead of consuming it. Now I help others get there too — no gatekeeping, just the clarity and frameworks I wish I'd had when I started.</p>
-      <a href="#book" class="btn btn-dark magnetic" style="margin-top:10px">Let's build yours</a>
+      <a href="https://calendly.com/krish-waje/30min" class="btn btn-dark magnetic" style="margin-top:10px">Book a free Clarity Call →</a>
     </div>
     <div class="reveal">
       <img src="story.jpg" alt="Krish Waje standing among shipping boxes of her eCommerce inventory" style="width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center;border-radius:22px;border:1.5px solid var(--ink);">
@@ -372,7 +371,7 @@
     <button type="button" class="modal-close" onclick="closeGate()" aria-label="Close">&times;</button>
     <h3>Where should I send it?</h3>
     <p>Pop your details in and the Business Starter Checklist lands in your inbox straight away.</p>
-    <form class="cap-form" name="workbook" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="gateSubmit(event,this)">
+    <form class='cap-form' method='POST' name='workbook' onsubmit='gateSubmit(event,this)'>
       <input type="hidden" name="form-name" value="workbook">
       <p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
       <input type="text" name="name" placeholder="First name" required>
@@ -387,7 +386,7 @@
     <div class="sec-label" style="color:var(--gold)">The digital program · coming soon</div>
     <h2 class="wl-h">Be first through the door.</h2>
     <p class="wl-p">Join the waitlist and you'll get early access, founder pricing, and the first look when the program drops. No spam — just the launch.</p>
-    <form class="cap-form" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="thanks(event,this)">
+    <form class='cap-form' method='POST' name='waitlist' onsubmit='thanks(event,this)'>
       <input type="hidden" name="form-name" value="waitlist">
       <p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
       <input type="email" name="email" placeholder="your@email.com" required>
@@ -400,7 +399,7 @@
   <div class="reveal">
     <h2>Get the clarity. Skip the chaos.</h2>
     <p>Real frameworks, founder lessons and behind-the-scenes from building Lunaire — straight to your inbox. No fluff, no hype.</p>
-    <form class="cap-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="thanks(event,this)">
+    <form class='cap-form' method='POST' name='newsletter' onsubmit='thanks(event,this)'>
       <input type="hidden" name="form-name" value="newsletter">
       <p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
       <input type="email" name="email" placeholder="your@email.com" required>
@@ -412,9 +411,9 @@
 
 <section class="final" id="book">
   <div class="reveal">
-    <h2>One session can <span class="grad">change everything.</span></h2>
-    <p>$299 AUD · one focused hour over Google Meet. Clear next steps, confident decisions, and a plan that saves you time, money and stress. Book a free discovery call first if you want to chat it through.</p>
-    <a href="https://calendly.com/krish-waje/30min" class="btn btn-fill magnetic" style="font-size:17px;padding:20px 44px">Book a free discovery call</a>
+    <h2>Start with a free <span class="grad">Clarity Call.</span></h2>
+    <p>20–30 minutes on Google Meet. We'll get clear on where you are, what's blocking you, and the smartest next move — whether that's a tool below, or a paid Strategy Session if you want the full hour together.</p>
+    <a href="https://calendly.com/krish-waje/30min" class="btn btn-fill magnetic" style="font-size:17px;padding:20px 44px">Book a free Clarity Call</a>
   </div>
 </section>
 
@@ -425,7 +424,7 @@
     <a href="https://tiktok.com/@kay_waje" class="magnetic">TikTok</a>
     <a href="https://www.youtube.com/@kay_waje" class="magnetic">YouTube</a>
     <a href="https://www.linkedin.com/in/krishwaje" class="magnetic">LinkedIn</a>
-    <a href="brands.html" class="magnetic">For brands</a>
+    <a class='magnetic' href='/brands'>For brands</a>
   </div>
   <div class="fine">© 2026 Krish Waje · kaywaje@gmail.com </div>
 </footer>
@@ -471,16 +470,31 @@ document.querySelectorAll('.magnetic').forEach(el=>{
     el.style.transform=`translate(${x*.3}px,${y*.4}px)`;ring.classList.add('grow');
   });
   el.addEventListener('mouseleave',()=>{el.style.transform='';ring.classList.remove('grow');});
+  el.addEventListener('mousedown',()=>{el.style.transition='none';el.style.transform='';});
+  el.addEventListener('mouseup',()=>{el.style.transition='';});
 });
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
+function animateCount(t){
+  const end=+t.dataset.count;let n=0;
+  const step=()=>{n+=Math.ceil(end/40);if(n>=end){t.textContent=end;}else{t.textContent=n;requestAnimationFrame(step);}};
+  step();
+}
 const co=new IntersectionObserver(es=>es.forEach(e=>{
-  if(e.isIntersecting){const t=e.target,end=+t.dataset.count;let n=0;
-    const step=()=>{n+=Math.ceil(end/40);if(n>=end){t.textContent=end;}else{t.textContent=n;requestAnimationFrame(step);}};step();co.unobserve(t);}
-}),{threshold:.6});
-document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+  if(e.isIntersecting){animateCount(e.target);co.unobserve(e.target);}
+}),{threshold:.3});
+document.querySelectorAll('[data-count]').forEach(el=>{
+  el.textContent=el.dataset.count;
+  co.observe(el);
+});
+window.addEventListener('load',()=>{
+  document.querySelectorAll('[data-count]').forEach(el=>{
+    const r=el.getBoundingClientRect();
+    if(r.top<window.innerHeight){animateCount(el);co.unobserve(el);}
+  });
+});
 
 function thanks(e,form){
   e.preventDefault();
