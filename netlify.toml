@@ -20,3 +20,28 @@
   to = "https://kaywaje.com/:splat"
   status = 301
   force = true
+
+# Old draft pages from before the 2027 rebrand: send visitors to the homepage (added 2026-12-05)
+[[redirects]]
+  from = "/index-draft"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index-draft.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index-backup-preshop"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index-backup-preshop.html"
+  to = "/"
+  status = 301
+  force = true
