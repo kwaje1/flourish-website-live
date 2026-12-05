@@ -277,6 +277,7 @@
     </div>
     <div class="card">
       <h3>Speaking enquiry</h3>
+      <p class="form-sent" id="speaking-sent" role="status" hidden>Thanks, your enquiry is in. I'll get back to you by email soon.</p>
       <form name="speaking" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/?sent=speaking#speaking">
         <input type="hidden" name="form-name" value="speaking">
         <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
@@ -354,6 +355,7 @@
   vid.addEventListener('error', function(){ btn.hidden=false; vid.hidden=true; });
 })();
 (function(){const map={book:'mentoring',services:'mentoring',results:'proof',press:'media',waitlist:'resources',hero:'top'};const h=location.hash.slice(1);if(map[h]&&!document.getElementById(h)){const el=document.getElementById(map[h]);if(el){history.replaceState(null,'','#'+map[h]);el.scrollIntoView();}}})();
+(function(){if(new URLSearchParams(location.search).get('sent')==='speaking'){const n=document.getElementById('speaking-sent');if(n){n.hidden=false;window.addEventListener('load',function(){setTimeout(function(){n.scrollIntoView({block:'center'});},60);});}}})();
 const b=document.querySelector('.menu-btn'),m=document.getElementById('mobile-nav');
 b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.classList.remove('open');b.setAttribute('aria-expanded',false)}));
