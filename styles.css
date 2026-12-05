@@ -214,3 +214,6 @@ section[id]{scroll-margin-top:64px}
   .intro{padding:56px 0 64px}
   .intro-player{width:340px}
 }
+
+.form-sent{background:var(--ivory);color:var(--burgundy);border-radius:var(--r);padding:12px 14px;font-weight:600;margin:0 0 14px}
+.form-sent[hidden]{display:none}
